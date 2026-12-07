@@ -76,7 +76,7 @@ interface StudiaDao {
 
 @Database(
     entities = [DisciplinaBanco::class, AtividadeBanco::class],
-    version = 1,
+    version = 2,
     exportSchema = false
 )
 abstract class BancoDoStudia : RoomDatabase() {
@@ -94,6 +94,7 @@ abstract class BancoDoStudia : RoomDatabase() {
                     BancoDoStudia::class.java,
                     "studia.db"
                 )
+                    .fallbackToDestructiveMigration()
                     .build()
                     .also { instancia = it }
             }

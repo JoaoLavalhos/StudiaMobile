@@ -8,7 +8,7 @@ import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Info
-import androidx.compose.material.icons.filled.Logout
+import androidx.compose.material.icons.automirrored.filled.Logout
 import androidx.compose.material.icons.filled.Person
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.HorizontalDivider
@@ -130,7 +130,7 @@ fun PerfilStudia(
                         .fillMaxWidth()
                         .heightIn(min = 48.dp)
                 ) {
-                    Icon(Icons.Filled.Logout, contentDescription = null)
+                    Icon(Icons.AutoMirrored.Filled.Logout, contentDescription = null)
                     Text(
                         text = "Sair da sessão",
                         modifier = Modifier.padding(start = 8.dp)
